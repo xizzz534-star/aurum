@@ -1,0 +1,42 @@
+{
+  "name": "aurum-exchange",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AURUM — премиальный симулятор биржевой торговли: живые цены, лимитные ордера, рыночные события и портфель в реальном времени.",
+  "author": "xizzz534-star",
+  "license": "MIT",
+  "homepage": "https://github.com/xizzz534-star/aurum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xizzz534-star/aurum.git"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "trading-simulator",
+    "exchange",
+    "sse",
+    "fintech"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
